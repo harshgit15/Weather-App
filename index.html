@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="weather-app">
+         <form id="my-form">
+            <input type="text" placeholder="Enter city" id="input" value="Bengaluru">
+            <input type="submit" id="submit" value="🔍">
+        </form>
+
+        <div class="weather-details">
+           <div class="icon">
+              <img src="https://imgs.search.brave.com/KGloMoHllszScoleD4ci8-RMvkkm28fLRl6h4j_FuyQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tYXJr/ZXRwbGFjZS5jYW52/YS5jb20vSEV3Smsv/TUFIRGhqSEV3Smsv/MS90bC9jYW52YS1w/YXJ0bHktY2xvdWR5/LXdlYXRoZXItaWNv/bi1NQUhEaGpIRXdK/ay5wbmc" alt="weather_icon" id="icon">
+           </div>
+            
+           <div class="city-details">
+             <h1>22°C</h1>
+            <h2>Bengaluru</h2>
+           </div>
+
+            <div class="more-details">
+                <div class="detail-1">
+                     <div class="img"><img src="./img/humidity.png" alt="humidity" id="h"></div>
+                     <div class="detail">
+                        <h3 id="humidity">53% Humidity</h3>
+                     </div>
+                </div>
+                <div class="detail-2">
+                     <div class="img"><img src="./img/wind.png" alt="wind" id="w"></div>
+                   <div class="detail">
+                      <h3 id="wind">5.66 km/h wind speed</h3>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

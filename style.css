@@ -1,0 +1,208 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+
+:root{
+    /* Background */
+    --bg-color: #ccc;
+
+    /* Weather Card Gradient */
+    --gradient-start: #43d9b8;
+    --gradient-middle: #6bcde4;
+    --gradient-end: #8f84df;
+
+    /* Text */
+    --text-white: #ffffff;
+    --text-light: rgba(255,255,255,0.85);
+
+    /* Input */
+    --input-bg: #ffffff;
+    --input-text: #333333;
+    --input-border: #dcdcdc;
+
+    /* Button */
+    --btn-bg: #ffffff;
+    --btn-text: #333333;
+
+    /* Shadow */
+    --card-shadow: rgba(0,0,0,0.15);
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.weather-app{
+    width: 25rem;
+    /* height: 30rem; */
+ background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(14,174,87,1) 0%, rgba(12,116,117,1) 90% );
+    border-radius: .5rem;
+    box-shadow: 0px 0px 10px 0;
+}
+
+form{
+    padding: 1rem;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+#input{
+    width: 100%;
+    outline: none;
+    border: 2px solid #ccc;
+    font-size: clamp(14px,2vw,19px);
+    padding: .5rem .8rem;
+    border-radius: 80px;
+}
+
+#submit{
+    width: 50px;
+    height: 40px;
+    border-radius: 50%;
+    outline: none;
+    border: 2px solid #ccc;
+    font-size: clamp(14px,2vw,90px);
+    background-color: #fff;
+}
+
+.weather-details{
+    width: 100%;
+    padding: 1rem;
+    /* background-color: yellow; */
+}
+
+.icon{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#icon{
+    width:5rem;
+    height:5rem;
+}
+
+.city-details{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* line-height: 1.5; */
+    align-items: center;
+    justify-content: center;
+    margin-top: .5rem;
+}
+
+.city-details h1{
+    font-size: clamp(24px,4vw,55px);
+    font-weight: 700;
+    color: #fff;
+}
+.city-details h2{
+     font-size: clamp(20px,3vw,35px);
+    font-weight: 500;
+    color: #fff;
+    margin-top: .3rem;
+}
+
+.more-details{
+    width: 100%;
+    /* min-height: 100px; */
+    padding: 1rem;
+    /* background-color: crimson; */
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content:space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.detail-1,
+.detail-2{
+    width: 50%;
+    /* min-height: 70px; */
+    background-color: rgba(255,255,255,.3);
+    backdrop-filter: blur(10px);
+    /* gap: 1rem; */
+    box-shadow: 0px 0px 5px 0;
+    border-radius: .5rem;
+    text-align: center;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: .3rem 1rem;
+}
+
+.detail-1 .img,
+.detail-2 .img{
+    width: 30%;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+
+}
+.detail-1 .detail{
+    width: 70%;
+    /* min-height: 50px; */
+    /* background-color: green; */
+}
+
+
+
+
+#h-icon,
+#w-icon{
+    width: 4rem;
+    height: 4rem;
+}
+
+h3{
+    font-size: clamp(16px,2vw,18px);
+    font-weight: 400;
+    color: #fff;
+    text-align: center;
+}
+
+#h,
+#w{
+    width: 2rem;
+    height: 2rem;
+    
+}
+
+.img{
+    /* background-color: red; */
+}
+
+
+@media (max-width:500px) {
+    .weather-app{
+        width: 90%;
+    }
+
+    .more-details{
+        margin-top: .5rem;
+        flex-direction: column;
+    }
+    .detail-1,
+    .detail-2{
+        width: 100%;
+    }
+}
